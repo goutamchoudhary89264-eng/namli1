@@ -1,0 +1,1168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Namli Public School, Neem Chowk, Namli, Madhya Pradesh">
+<title>Namli Public School | Official Website</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --blue: #123b70;
+    --dark: #092344;
+    --light: #edf4fc;
+    --orange: #f5a623;
+}
+
+body {
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 92%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* TOP BAR */
+
+.topbar {
+    background: var(--blue);
+    color: white;
+    padding: 6px 0;
+    font-size: 13px;
+}
+
+.topbar .container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.topbar a {
+    color: white;
+    text-decoration: none;
+}
+
+/* HEADER */
+
+header {
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 12px #00000015;
+}
+
+.navbar {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+}
+
+.logo h2 {
+    color: var(--blue);
+    font-size: 20px;
+}
+
+.logo p {
+    font-size: 10px;
+    color: #777;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #222;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--orange);
+}
+
+.admission-btn {
+    background: var(--orange);
+    color: white !important;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: var(--blue);
+    cursor: pointer;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 570px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    color: white;
+    background: #173653;
+}
+
+.hero-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 45%;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(4,20,45,.88),
+        rgba(4,20,45,.55),
+        rgba(4,20,45,.15)
+    );
+}
+
+.hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-content {
+    max-width: 680px;
+    padding: 70px 0;
+}
+
+.hero-tag {
+    color: #ffd08a;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 14px;
+}
+
+.hero h1 {
+    font-size: clamp(38px,5vw,62px);
+    line-height: 1.13;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: #ffb342;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 25px;
+    max-width: 600px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--orange);
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #dc850c;
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid white;
+    margin-left: 8px;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: var(--blue);
+}
+
+/* COMMON SECTION */
+
+section:not(.hero) {
+    padding: 48px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.section-title span {
+    color: var(--orange);
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.section-title h2 {
+    color: var(--blue);
+    font-size: 30px;
+    margin: 5px 0;
+}
+
+.section-title p {
+    color: #777;
+    font-size: 14px;
+}
+
+/* ABOUT */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 32px;
+}
+
+.about-img img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px #0002;
+}
+
+.about-content h2 {
+    color: var(--blue);
+    font-size: 29px;
+    margin: 8px 0;
+}
+
+.about-content p {
+    color: #666;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.about-points {
+    list-style: none;
+    margin: 12px 0;
+}
+
+.about-points li {
+    padding: 5px 0;
+    font-size: 14px;
+}
+
+.about-points li::before {
+    content: "✓ ";
+    color: green;
+    font-weight: bold;
+}
+
+/* FACILITIES */
+
+.features {
+    background: var(--light);
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 18px;
+}
+
+.card {
+    background: white;
+    text-align: center;
+    padding: 25px 18px;
+    border-radius: 9px;
+    box-shadow: 0 4px 15px #0000000c;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px #0002;
+}
+
+.card-icon {
+    font-size: 36px;
+    margin-bottom: 6px;
+}
+
+.card h3 {
+    color: var(--blue);
+    margin-bottom: 5px;
+    font-size: 18px;
+}
+
+.card p {
+    color: #777;
+    font-size: 13px;
+}
+
+/* ACADEMICS */
+
+.academic-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+
+.academic-card {
+    overflow: hidden;
+    border-radius: 9px;
+    box-shadow: 0 4px 15px #0002;
+    background: white;
+    transition: .3s;
+}
+
+.academic-card:hover {
+    transform: translateY(-5px);
+}
+
+.academic-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.academic-card div {
+    padding: 16px;
+}
+
+.academic-card h3 {
+    color: var(--blue);
+    margin-bottom: 5px;
+    font-size: 18px;
+}
+
+.academic-card p {
+    font-size: 14px;
+    color: #777;
+}
+
+/* OWNERS */
+
+.owner-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+    max-width: 720px;
+    margin: auto;
+}
+
+.owner-card {
+    background: var(--light);
+    text-align: center;
+    padding: 30px 15px;
+    border-radius: 10px;
+    border-bottom: 4px solid var(--orange);
+    transition: .3s;
+}
+
+.owner-card:hover {
+    transform: translateY(-5px);
+}
+
+.owner-card h3 {
+    color: var(--blue);
+    font-size: 22px;
+}
+
+.owner-card p {
+    color: #777;
+    font-weight: bold;
+}
+
+/* CONTACT */
+
+.contact {
+    background: var(--light);
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.contact-info {
+    background: var(--blue);
+    color: white;
+    padding: 28px;
+    border-radius: 9px;
+}
+
+.contact-info h2 {
+    margin-bottom: 12px;
+}
+
+.contact-item {
+    margin: 15px 0;
+    overflow-wrap: anywhere;
+}
+
+.contact-item a {
+    color: white;
+    text-decoration: none;
+}
+
+.contact-form {
+    background: white;
+    padding: 25px;
+    border-radius: 9px;
+}
+
+.contact-form h2 {
+    color: var(--blue);
+    margin-bottom: 13px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.contact-form textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+.map {
+    height: 250px;
+    margin-top: 22px;
+    border-radius: 9px;
+    overflow: hidden;
+}
+
+.map iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--dark);
+    color: white;
+    padding: 32px 0 12px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 25px;
+    margin-bottom: 22px;
+}
+
+footer h3 {
+    color: #ffb342;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+footer p,
+footer a {
+    color: #d5ddeb;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.footer-links a:hover {
+    color: var(--orange);
+}
+
+.copyright {
+    border-top: 1px solid #ffffff25;
+    text-align: center;
+    padding-top: 12px;
+    font-size: 12px;
+}
+
+/* WHATSAPP */
+
+.whatsapp {
+    position: fixed;
+    right: 18px;
+    bottom: 18px;
+    background: #25d366;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    z-index: 1000;
+    box-shadow: 0 4px 15px #0003;
+}
+
+/* TABLET */
+
+@media(max-width:1000px) {
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        padding: 22px;
+        gap: 17px;
+        box-shadow: 0 5px 15px #0002;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .about-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card-grid,
+    .academic-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:600px) {
+
+    .topbar .container {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .navbar {
+        min-height: 68px;
+    }
+
+    .logo img {
+        width: 45px;
+        height: 45px;
+    }
+
+    .logo h2 {
+        font-size: 16px;
+    }
+
+    .logo p {
+        font-size: 8px;
+    }
+
+    .nav-links {
+        top: 68px;
+    }
+
+    .hero {
+        min-height: 480px;
+    }
+
+    .hero-image {
+        object-position: 55% center;
+    }
+
+    .hero-content {
+        padding: 45px 0;
+    }
+
+    .hero h1 {
+        font-size: 37px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .hero-tag {
+        font-size: 11px;
+    }
+
+    section:not(.hero) {
+        padding: 35px 0;
+    }
+
+    .section-title h2 {
+        font-size: 25px;
+    }
+
+    .card-grid,
+    .academic-grid,
+    .owner-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-img img {
+        height: 240px;
+    }
+
+    .academic-card img {
+        height: 210px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .contact-info,
+    .contact-form {
+        padding: 20px;
+    }
+
+    .btn {
+        padding: 10px 13px;
+        font-size: 12px;
+    }
+
+    .whatsapp {
+        right: 10px;
+        bottom: 10px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="topbar">
+    <div class="container">
+        <span>Neem Chowk, Namli, Madhya Pradesh</span>
+
+        <span>
+            <a href="tel:8349052557">8349052557</a> |
+            <a href="mailto:npsnamli@gmail.com">npsnamli@gmail.com</a>
+        </span>
+    </div>
+</div>
+
+<!-- HEADER -->
+
+<header>
+<div class="container navbar">
+
+    <div class="logo">
+        <img src="NPS.png" alt="Namli Public School Logo">
+
+        <div>
+            <h2>Namli Public School</h2>
+            <p>LEARN TODAY, LEAD TOMORROW</p>
+        </div>
+    </div>
+
+    <button class="menu-btn" id="menuBtn"
+    aria-label="Open menu" aria-expanded="false">☰</button>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#academics">Academics</a></li>
+        <li><a href="#facilities">Facilities</a></li>
+        <li><a href="#owners">Owners</a></li>
+        <li><a href="#contact" class="admission-btn">Admission Enquiry</a></li>
+    </ul>
+
+</div>
+</header>
+
+<!-- HERO SECTION: CLASSROOM WITH CHILDREN -->
+
+<section class="hero" id="home">
+
+    <img
+        class="hero-image"
+        src="https://www.unicef.org/india/sites/unicef.org.india/files/styles/open_graph_image/public/UNI490076.webp.jpeg?itok=hOwumapu"
+        alt="Indian school children studying together in a classroom"
+    >
+
+    <div class="container">
+        <div class="hero-content">
+
+            <span class="hero-tag">
+                WELCOME TO NAMLI PUBLIC SCHOOL
+            </span>
+
+            <h1>
+                Building Bright
+                <span>Futures</span>
+                Through Education
+            </h1>
+
+            <p>
+                Welcome to Namli Public School, where education,
+                knowledge, creativity and personal development
+                come together for a brighter future.
+            </p>
+
+            <a href="#about" class="btn">
+                Explore Our School
+            </a>
+
+            <a href="#contact" class="btn btn-outline">
+                Contact Us
+            </a>
+
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+<div class="container">
+
+    <div class="about-grid">
+
+        <div class="about-img">
+            <img
+            src="https://www.matasukhdevischool.com/Content/assets/images/class-room.jpg"
+            alt="Indian students studying in a bright classroom"
+            loading="lazy">
+        </div>
+
+        <div class="about-content">
+
+            <span style="color:#f5a623;font-weight:bold;">
+                ABOUT OUR SCHOOL
+            </span>
+
+            <h2>Welcome to Namli Public School</h2>
+
+            <p>
+                Namli Public School is dedicated to providing
+                a positive and supportive learning environment
+                for students.
+            </p>
+
+            <p>
+                Our aim is to encourage students to develop
+                knowledge, confidence, creativity and good values.
+            </p>
+
+            <ul class="about-points">
+                <li>Student-focused learning</li>
+                <li>Positive learning environment</li>
+                <li>Academic development</li>
+                <li>Personality and skill development</li>
+            </ul>
+
+            <a href="#contact" class="btn">Get In Touch</a>
+
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- FACILITIES -->
+
+<section class="features" id="facilities">
+<div class="container">
+
+    <div class="section-title">
+        <span>OUR FACILITIES</span>
+        <h2>What We Offer</h2>
+        <p>A supportive environment for learning and growth.</p>
+    </div>
+
+    <div class="card-grid">
+
+        <div class="card">
+            <div class="card-icon">📚</div>
+            <h3>Quality Education</h3>
+            <p>Focus on knowledge, understanding and learning.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">💻</div>
+            <h3>Computer Education</h3>
+            <p>Opportunities to learn computers and technology.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">🏫</div>
+            <h3>Smart Learning</h3>
+            <p>A positive environment that encourages learning.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">⚽</div>
+            <h3>Sports Activities</h3>
+            <p>Encouraging physical activity and teamwork.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">🎨</div>
+            <h3>Creative Activities</h3>
+            <p>Encouraging creativity and new ideas.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">🌟</div>
+            <h3>Personal Development</h3>
+            <p>Building confidence and positive values.</p>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- ACADEMICS -->
+
+<section id="academics">
+<div class="container">
+
+    <div class="section-title">
+        <span>ACADEMICS</span>
+        <h2>Learning & Education</h2>
+        <p>Helping students grow through learning.</p>
+    </div>
+
+    <div class="academic-grid">
+
+        <div class="academic-card">
+
+            <img
+            src="https://indianpublicschool.com/UserFiles/images/ips/classroom-img2.webp"
+            alt="Primary school children in classroom"
+            loading="lazy">
+
+            <div>
+                <h3>Primary Education</h3>
+                <p>Building strong foundations for young learners.</p>
+            </div>
+        </div>
+
+        <div class="academic-card">
+
+            <img
+            src="https://klesstatenippani.com/images/academics/1.jpg"
+            alt="School children learning together"
+            loading="lazy">
+
+            <div>
+                <h3>Middle Education</h3>
+                <p>Developing knowledge and independent thinking.</p>
+            </div>
+        </div>
+
+        <div class="academic-card">
+
+            <img
+            src="https://images.indianexpress.com/2022/07/school-students-express-1.jpg?w=1200"
+            alt="Students studying in classroom"
+            loading="lazy">
+
+            <div>
+                <h3>Higher Education</h3>
+                <p>Preparing students for future opportunities.</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- OWNERS -->
+
+<section id="owners">
+<div class="container">
+
+    <div class="section-title">
+        <span>OUR SCHOOL</span>
+        <h2>School Owners</h2>
+        <p>Meet the owners of Namli Public School.</p>
+    </div>
+
+    <div class="owner-grid">
+
+        <div class="owner-card">
+            <h3>Vishnu Gujriya</h3>
+            <p>Owner</p>
+        </div>
+
+        <div class="owner-card">
+            <h3>Ravi Gehlot</h3>
+            <p>Owner</p>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+<div class="container">
+
+    <div class="section-title">
+        <span>CONTACT US</span>
+        <h2>Get In Touch With Us</h2>
+        <p>For admission enquiries and school information.</p>
+    </div>
+
+    <div class="contact-grid">
+
+        <div class="contact-info">
+
+            <h2>Namli Public School</h2>
+
+            <div class="contact-item">
+                <strong>Address</strong>
+                <p>Neem Chowk, Namli, Madhya Pradesh, India</p>
+            </div>
+
+            <div class="contact-item">
+                <strong>Phone Number</strong>
+                <p>
+                    <a href="tel:8349052557">8349052557</a>
+                </p>
+            </div>
+
+            <div class="contact-item">
+                <strong>Email Address</strong>
+                <p>
+                    <a href="mailto:npsnamli@gmail.com">
+                    npsnamli@gmail.com
+                    </a>
+                </p>
+            </div>
+
+            <div class="contact-item">
+                <strong>Owners</strong>
+                <p>Vishnu Gujriya & Ravi Gehlot</p>
+            </div>
+
+        </div>
+
+        <div class="contact-form">
+
+            <h2>Admission Enquiry</h2>
+
+            <form id="enquiryForm">
+
+                <input type="text" id="name"
+                placeholder="Student / Parent Name" required>
+
+                <input type="tel" id="phone"
+                placeholder="Mobile Number"
+                pattern="[0-9]{10}" maxlength="10" required>
+
+                <input type="text" id="className"
+                placeholder="Class for Admission" required>
+
+                <textarea id="message"
+                placeholder="Your Message"></textarea>
+
+                <button type="submit" class="btn">
+                    Send Enquiry
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <div class="map">
+        <iframe
+        src="https://maps.google.com/maps?q=Neem%20Chowk%20Namli%20Madhya%20Pradesh&t=&z=14&ie=UTF8&iwloc=&output=embed"
+        loading="lazy"
+        title="Namli Public School Location">
+        </iframe>
+    </div>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+<div class="container">
+
+    <div class="footer-grid">
+
+        <div>
+            <h3>Namli Public School</h3>
+            <p>
+                Building bright futures through education,
+                knowledge, creativity and confidence.
+            </p>
+        </div>
+
+        <div>
+            <h3>Quick Links</h3>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#academics">Academics</a>
+                <a href="#facilities">Facilities</a>
+                <a href="#owners">Owners</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+
+        <div>
+            <h3>Contact Details</h3>
+
+            <div class="footer-links">
+                <a href="tel:8349052557">8349052557</a>
+                <a href="mailto:npsnamli@gmail.com">
+                    npsnamli@gmail.com
+                </a>
+                <p>Neem Chowk, Namli, MP</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © <span id="year"></span> Namli Public School.
+        All Rights Reserved.
+    </div>
+
+</div>
+</footer>
+
+<!-- WHATSAPP -->
+
+<a class="whatsapp"
+href="https://wa.me/918349052557"
+target="_blank"
+rel="noopener">
+    WhatsApp Us
+</a>
+
+<script>
+
+// MOBILE MENU
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", function() {
+
+    navLinks.classList.toggle("active");
+
+    const isOpen = navLinks.classList.contains("active");
+
+    menuBtn.setAttribute("aria-expanded", isOpen);
+    menuBtn.innerHTML = isOpen ? "✕" : "☰";
+
+});
+
+// CLOSE MOBILE MENU
+
+document.querySelectorAll(".nav-links a").forEach(function(link) {
+
+    link.addEventListener("click", function() {
+
+        navLinks.classList.remove("active");
+        menuBtn.innerHTML = "☰";
+        menuBtn.setAttribute("aria-expanded", "false");
+
+    });
+
+});
+
+// CURRENT YEAR
+
+document.getElementById("year").textContent =
+new Date().getFullYear();
+
+// ADMISSION FORM
+
+document.getElementById("enquiryForm")
+.addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    const name = document.getElementById("name").value;
+    const phone = document.getElementById("phone").value;
+    const className = document.getElementById("className").value;
+    const message = document.getElementById("message").value;
+
+    const subject = encodeURIComponent(
+        "Admission Enquiry - Namli Public School"
+    );
+
+    const body = encodeURIComponent(
+        "Student / Parent Name: " + name +
+        "\nMobile Number: " + phone +
+        "\nClass: " + className +
+        "\nMessage: " + message
+    );
+
+    window.location.href =
+        "mailto:npsnamli@gmail.com?subject=" +
+        subject + "&body=" + body;
+
+});
+
+</script>
+
+</body>
+</html>
